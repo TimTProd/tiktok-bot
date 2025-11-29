@@ -118,6 +118,9 @@ async def handle_message(message: types.Message):
         )
         return
     
+    # Отправляем сообщение о начале процесса
+    await message.answer("Пересылаю...")
+    
     try:
         # Скачиваем видео
         video_path = await download_tiktok_video(text)
