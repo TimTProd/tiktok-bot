@@ -1,2 +1,4 @@
 .env
 .venv/
+daily_stats.json
+downloads/
